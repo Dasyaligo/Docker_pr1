@@ -1,0 +1,9 @@
+
+FROM dart:stable AS build
+
+WORKDIR /app
+
+COPY calc.dart .
+
+
+CMD ["dart", "calc.dart"]
